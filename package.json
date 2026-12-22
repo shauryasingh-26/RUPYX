@@ -1,0 +1,21 @@
+{
+  "name": "payment-connector",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone checkout connector with a lazy-loaded widget, dual payment flows, server verification, and pluggable provider adapters.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "host": "node examples/host-site/host-server.js",
+    "smoke": "node scripts/smoke-test.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "qrcode": "^1.5.4"
+  }
+}
